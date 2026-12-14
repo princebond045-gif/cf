@@ -3,7 +3,7 @@ const config = require('./config');
 
 const connectDB = async () => {
   try {
-    const conn = await mongoose.connect(config.mongoUri, {
+    const conn = await mongoose.connect(config.MONGO_URI, {
       autoIndex: true
     });
     console.log(`[Database] MongoDB Connected: ${conn.connection.host}`);
